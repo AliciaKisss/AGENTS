@@ -16,6 +16,9 @@ than a second of work each time.
 the free Scriptable app. See
 [ipad/README.md](ipad/README.md) for setup.
 
+**Game:** `pickleball/` is *Kitchen Rally*, a pickleball game for the browser
+and Android. See [pickleball/README.md](pickleball/README.md).
+
 ## Set up on a Mac
 
 ```bash
